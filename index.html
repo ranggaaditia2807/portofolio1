@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Rangga Aditia - Web Developer">
+  <title>Rangga Aditia — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <img class="logo" src="assets/img/rangga1.jpeg" alt="Logo Rangga Aditia" width="55" height="50">
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#articles">Articles</a>
+      <a href="#booking">Bookings</a>
+      <a href="#resume">Resume</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="resume-btn" href="#resume"><span data-i18n="resume.btn">Download Resume</span> <span>↗</span></a>
+      <button class="icon-btn" id="langBtn" aria-label="Ubah bahasa">ID</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Ubah tema">☼</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+  <button class="sidebar-close" id="sidebarClose">×</button>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#articles">Articles</a>
+    <a href="#booking">Bookings</a>
+    <a href="#resume">Resume</a>
+  </nav>
+</aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-top">
+        <div class="hero-title">
+          <p class="eyebrow" data-i18n="hero.eyebrow">WEB DEVELOPER • PPLG STUDENT</p>
+          <h1>Think<span>.</span> Design<span>.</span> Develop<span>.</span></h1>
+        </div>
+
+        <div class="hero-profile">
+          <div class="avatar"><img src="assets/img/rangga1.jpeg" alt="Rangga Aditia" width="78" height="92"></div>
+          <div>
+            <h2>Rangga Aditia</h2>
+            <p data-i18n="hero.role">Web Developer</p>
+            <span class="status"><i></i><span data-i18n="hero.available">Available for work</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="hero-desc" data-i18n="hero.desc">
+          Saya membangun website yang modern, responsif, dan mudah digunakan.
+          Fokus pada HTML, CSS, JavaScript, PHP, Python, dan MySQL.
+        </p>
+
+        <div class="stats">
+          <div><strong>4<span>+</span></strong><small data-i18n="stats.projects">Projects</small></div>
+          <div><strong>5<span>+</span></strong><small data-i18n="stats.tech">Technologies</small></div>
+          <div><strong>3<span>+</span></strong><small data-i18n="stats.years">Years Learning</small></div>
+        </div>
+      </div>
+
+      <div class="scroll-line"><span data-i18n="scroll">SCROLL TO EXPLORE</span><i></i></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="services.eyebrow">WHAT I DO</p>
+          <h2 data-i18n="services.title">Skills & Services</h2>
+        </div>
+        <p class="muted" data-i18n="services.sub">Solusi digital sederhana dengan tampilan profesional.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="number">01</span>
+          <div class="service-icon">&lt;/&gt;</div>
+          <h3 data-i18n="services.s1.title">Web Development</h3>
+          <p data-i18n="services.s1.desc">Membuat website responsif menggunakan HTML, CSS, JavaScript, PHP, dan database
+            MySQL.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </article>
+
+        <article class="service-card">
+          <span class="number">02</span>
+          <div class="service-icon">◈</div>
+          <h3 data-i18n="services.s2.title">UI / Landing Page</h3>
+          <p data-i18n="services.s2.desc">Desain halaman yang bersih, modern, mobile-friendly, dan fokus pada pengalaman
+            pengguna.</p>
+          <div class="tags"><span>UI</span><span>Responsive</span><span>UX</span></div>
+        </article>
+
+        <article class="service-card">
+          <span class="number">03</span>
+          <div class="service-icon">⌘</div>
+          <h3 data-i18n="services.s3.title">CRUD & Database</h3>
+          <p data-i18n="services.s3.desc">Membangun sistem CRUD untuk data produk, transaksi, inventaris, menu, dan
+            kebutuhan lainnya.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>CRUD</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="projects.eyebrow">SELECTED WORKS</p>
+          <h2 data-i18n="projects.title">My Best Projects</h2>
+        </div>
+        <a class="text-link" href="#booking" data-i18n="projects.cta">Start a project ↗</a>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-visual inventory">
+            <span>GUDANG</span>
+            <b>UPT GANDUL</b>
+            <div><img src="assets/img/gudang.png" alt="Gudang UPT Gandul" width="300" height="200">
+            </div>
+          </div>
+          <div class="project-info">
+            <div><span class="project-no">01</span><span>Inventory System</span></div>
+            <h3>Gudang UPT Gandul</h3>
+            <p data-i18n="projects.p1.desc">Sistem manajemen gudang dengan dashboard, transaksi, laporan, dan
+              pengelolaan data.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="project-ca*
+        rd">
+          <div class="project-visual cafe">
+            <span>Sistem</span>
+            <b>Absensi</b>
+            <img src="assets/img/absensi.png" alt="Sistem Absensi" width="300" height="200">
+          </div>
+          <div class="project-info">
+            <div><span class="project-no">02</span><span>CRUD System</span></div>
+            <h3>Sistem Absensi</h3>
+            <p data-i18n="projects.p2.desc">Aplikasi pengelolaan Data Absensi dan Laporan.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual parking">
+            <span>PARKING</span>
+            <b>SYSTEM</b>
+            <img src="assets/img/parkir.png" alt="Parking Management System" width="300" height="200">
+          </div>
+          <div class="project-info">
+            <div><span class="project-no">03</span><span>Web Application</span></div>
+            <p data-i18n="projects.p3.desc">Sistem pencatatan kendaraan, tarif, dan transaksi parkir dengan fitur admin,
+              user, laporan transaksi,aktivitas login, dan jenis kendaraan .</p>
+            <div class="tags">
+              <span>PHP</span><span>MySQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual parking">
+            <span>System</span>
+            <b>Track Perjalanan</b>
+            <img src="assets/img/perjalanan.png" alt="Tracking System" width="300" height="200">
+          </div>
+          <div class="project-info">
+            <div><span class="project-no">04 
+            </span><span>Web Application</span>
+          </div>
+            <p data-i18n="projects.p4.desc">Sistem pencatatan perjalanan, admin, user, dan kelola data </p>
+            <div class="tags">
+              <span>PHP</span><span>MySQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual parking">
+            <span>System</span>
+            <b>Perpustakaan Digital</b>
+            <img src="assets/img/db_peminjaman_buku.png" alt="Digital Library System" width="300" height="200">
+          </div>
+          <div class="project-info">
+            <div><span class="project-no">05 </span><span>Web Application</span></div>
+            <p data-i18n="projects.p5.desc">Sistem </p>
+            <div class="tags">
+              <span>PHP</span><span>MySQL</span><span>CRUD</span><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+    <section class="section achievements" id="achievements">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="achv.eyebrow">MILESTONES</p>
+          <h2 data-i18n="achv.title">Achievements</h2>
+        </div>
+      </div>
+
+      <div class="achievement-list">
+        <div class="achievement">
+          <span>2026</span>
+          <div>
+            <h3 data-i18n="achv.a1.title">Web Development Projects</h3>
+            <p data-i18n="achv.a1.desc">Mengembangkan beberapa aplikasi web dan sistem CRUD sebagai project
+              pembelajaran.</p>
+          </div>
+          <b>↗</b>
+        </div>
+        <div class="achievement">
+          <span>2025</span>
+          <div>
+            <h3>SMK — PPLG</h3>
+            <p data-i18n="achv.a2.desc">Pengembangan Perangkat Lunak dan Gim — fokus pada pemrograman dan pengembangan
+              aplikasi.</p>
+          </div>
+          <b>↗</b>
+        </div>
+        <div class="achievement">
+          <span>2026-sekarang</span>
+          <div>
+            <h3>Universitas Indraprasta PGRI</h3>
+            <p>Saya merupakan mahasiswa Teknik Informatika di Universitas Indraprasta PGRI yang memiliki minat pada pengembangan perangkat lunak dan teknologi informasi. Memiliki pengalaman dalam pemrograman, pengembangan aplikasi, dan basis data, serta terus mengembangkan kemampuan problem solving dan logika pemrograman melalui berbagai proyek.
+</p>
+          </div>
+          <b>↗</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="section articles" id="articles">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="art.eyebrow">FROM MY NOTES</p>
+          <h2 data-i18n="art.title">Articles</h2>
+        </div>
+      </div>
+
+      <div class="article-grid">
+        <article><span>01 / WEB</span>
+          <h3 data-i18n="art.a1.title">Belajar HTML dari dasar sampai membuat website</h3>
+          <p data-i18n="art.a1.desc">Catatan singkat tentang struktur halaman web dan praktik terbaik.</p><a
+            href="#booking" data-i18n="readmore">Read more ↗</a>
+        </article>
+        <article><span>02 / CODE</span>
+          <h3 data-i18n="art.a2.title">Mengenal JavaScript untuk website interaktif</h3>
+          <p data-i18n="art.a2.desc">Bagaimana JavaScript membuat website lebih hidup dan interaktif.</p><a
+            href="#booking" data-i18n="readmore">Read more ↗</a>
+        </article>
+        <article><span>03 / DATABASE</span>
+          <h3 data-i18n="art.a3.title">Dasar CRUD dengan PHP dan MySQL</h3>
+          <p data-i18n="art.a3.desc">Konsep Create, Read, Update, Delete untuk aplikasi web.</p><a href="#booking"
+            data-i18n="readmore">Read
+            more ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="booking-wrap">
+        <div class="booking-copy">
+          <p class="eyebrow" data-i18n="booking.eyebrow">LET'S WORK TOGETHER</p>
+          <h2><span data-i18n="booking.title">Punya project?</span><br><span>Let's talk.</span></h2>
+          <p class="muted" data-i18n="booking.sub">Isi form di samping dan ceritakan kebutuhan website atau project
+            kamu.</p>
+          <div class="contact-line"><span data-i18n="booking.contact">Available for freelance & collaboration</span>
+            <i></i>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+
+          <label>
+            <span data-i18n="form.name">Nama</span>
+            <input type="text" id="name" name="name" placeholder="Nama kamu" required>
+          </label>
+
+          <label>
+            Gmail
+            <input type="email" id="gmail" name="gmail" placeholder="nama@gmail.com" required>
+          </label>
+
+          <label>
+            <span data-i18n="form.project">Jenis Project</span>
+            <select id="projectType" name="project" required>
+              <option value="" data-i18n="form.choose">Pilih project</option>
+              <option data-i18n="form.opt1">Website / Landing Page</option>
+              <option data-i18n="form.opt2">Web Application</option>
+              <option data-i18n="form.opt3">CRUD / Database</option>
+              <option data-i18n="form.opt4">Portfolio Website</option>
+              <option data-i18n="form.opt5">Lainnya</option>
+            </select>
+          </label>
+
+          <label>
+            <span data-i18n="form.message">Pesan</span>
+            <textarea id="message" name="message" rows="5" placeholder="Ceritakan project kamu..." required></textarea>
+          </label>
+
+          <button class="submit-btn" type="submit">
+            <span data-i18n="form.submit">Send Message</span> <span>↗</span>
+          </button>
+
+          <p class="form-note" id="formNote"></p>
+
+        </form>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <p class="eyebrow" data-i18n="resume.eyebrow">RESUME</p>
+      <h2><span data-i18n="resume.title">Ready to build something</span><br><span>great?</span></h2>
+      <div class="resume-actions">
+        <button class="resume-btn large" id="downloadResume"><span data-i18n="resume.btn">Download Resume</span>
+          <span>↓</span></button>
+        <a class="outline-btn" href="#booking" data-i18n="resume.contact">Contact Me ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+  <a class="logo" href="#home">
+    <img src="assets/img/rangga1.jpeg" alt="Rangga Aditia" width="40" height="45">
+  </a>
+  <p>Rangga Aditia © 2026</p>
+</div>
+    <div class="socials"><a href="https://github.com/ranggaaditia2807">GitHub</a><a href="https://www.linkedin.com/in/rangga-aditia-0a73b83a0/">LinkedIn</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
